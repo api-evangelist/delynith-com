@@ -1,0 +1,29 @@
+aid: delynith-com
+name: Delynith x402 EVM Risk & Gas API
+description: 'Delynith x402 EVM Risk & Gas API is a company surfaced via the API Evangelist harvest backlog
+  (source: new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/delynith-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-20'
+modified: '2026-12-20'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://x402.delynith.com/
+- type: Documentation
+  url: https://x402.delynith.com/openapi.json
+x-submission-notes: 'Pay-per-call x402 v2 & Streamable HTTP MCP server (v1.6.1, 10 MCP tools / 9 paid
+  REST GET+POST endpoints) for AI agents on Base, Ethereum, Arbitrum, and Optimism. Discovery files: /catalog
+  ($0), /openapi.json (OpenAPI 3.1), /llms.txt, /.well-known/x402, /.well-known/mcp.json, /.w'
+x-submission-probe: 2026-12-20 root 200, invented path 404, docs 200
